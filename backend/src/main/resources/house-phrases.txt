@@ -1,0 +1,31 @@
+# Hand-written lines, used until the LLM has written its own. Same rules as PhraseKind.
+DOT|{bowler} keeps it tight. {batter} pushes it to {zone} and stays home.
+DOT|{batter} defends towards {zone}. Nothing doing.
+DOT|A {length} ball from {bowler}, played straight to {zone}.
+DOT|{batter} looks for the gap at {zone} and finds the fielder.
+RUNS|{batter} works it to {zone} for {runs}.
+RUNS|A {length} ball, tucked away to {zone}. {batter} takes {runs}.
+RUNS|{batter} picks up {runs} through {zone}.
+RUNS|Placed into the gap at {zone}, and {batter} has {runs}.
+FOUR|{batter} finds the rope at {zone}. {bowler} can only watch it go.
+FOUR|A {length} ball and {batter} puts it away through {zone}.
+FOUR|{batter} splits the field at {zone}. That is four all the way.
+SIX|{batter} clears {zone} and it lands well past the rope.
+SIX|Up and gone over {zone}! {batter} got all of that.
+SIX|A {length} ball from {bowler}, and {batter} sends it into the stands at {zone}.
+WIDE|{bowler} loses the line and that is called wide.
+WIDE|Too far from {batter} to reach. Wide called.
+NO_BALL|{bowler} oversteps. {batter} gets a free hit next.
+NO_BALL|No-ball from {bowler}, and a free hit to follow.
+BYES|Past the bat of {batter}, and they run {runs}.
+BYES|{batter} misses out, but they still collect {runs}.
+BOWLED|{bowler} goes through {batter} and hits the stumps!
+BOWLED|A {length} ball beats the bat of {batter}. Bowled by {bowler}!
+CAUGHT|{batter} hits it in the air and {fielder} takes the catch. {bowler} strikes.
+CAUGHT|{bowler} draws the shot, {fielder} holds on, and {batter} has to go.
+LBW|{batter} is trapped in front by {bowler}. Up goes the finger!
+LBW|A {length} ball from {bowler} hits the pad, and {batter} is lbw.
+STUMPED|{batter} is out of the crease and {fielder} whips off the bails.
+STUMPED|Beaten by {bowler}, and {fielder} completes the stumping of {batter}.
+RUN_OUT|{batter} is short of the crease. Sharp work from {fielder}.
+RUN_OUT|A mix-up in the middle, and {fielder} runs out {batter}.
